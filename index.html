@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090910">
+  <title>A Little Piece of My Heart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <nav class="topbar">
+    <a class="brand" href="#" id="homeLink">for someone <span>✦</span></a>
+    <span class="nav-caption">A LITTLE STORY</span>
+  </nav>
+
+  <main>
+    <!-- PAGE 1: COVER -->
+    <section class="page cover active" id="page1">
+      <div class="moon"></div>
+      <p class="eyebrow">A COLLECTION OF THOUGHTS & MEMORIES</p>
+      <h1>A Little Piece<br><em>of My Heart.</em></h1>
+      <p class="intro">There are things I don't always know how to say.<br>So, I put a little of them here.</p>
+      <button class="primary-btn" id="openStory">Read my words <span>→</span></button>
+      <p class="scroll-note">MADE WITH A LITTLE WARMTH</p>
+    </section>
+
+    <!-- PAGE 2: WORDS + MUSIC BUTTON -->
+    <section class="page" id="page2">
+      <div class="page-inner">
+        <p class="eyebrow">CHAPTER 01 · WORDS I KEEP FOR YOU</p>
+        <p class="page-number">02 / 05</p>
+        <div class="letter-card">
+          <span class="quote-mark">“</span>
+          <h2 id="mainWords">I don't need every moment to be perfect. Some of the simplest moments become special just because you are part of them.</h2>
+          <p class="letter-sign">— a thought from me, to you</p>
+        </div>
+        <div class="song-invite">
+          <p class="eyebrow">A SONG FOR THIS MOMENT</p>
+          <p>Some feelings are easier to hear than to explain.</p>
+          <button class="outline-btn" id="openMusic">♪ &nbsp; Listen to the song</button>
+        </div>
+        <div class="page-nav">
+          <button class="text-btn" id="backCover">← Back</button>
+          <span class="nav-dots"><i class="current"></i><i></i></span>
+          <button class="next-btn" id="toPage3">Next page →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MUSIC VIEW: opens from page 2 -->
+    <section class="page music-view" id="musicPage">
+      <div class="page-inner music-inner">
+        <p class="eyebrow">A LITTLE MUSIC BREAK</p>
+        <h2 class="music-title">Let the music<br><em>say it for me.</em></h2>
+        <div class="player-card">
+          <div class="vinyl" id="vinyl">
+            <div class="vinyl-label"><img src="moonlight.jpg" alt="Sunset album cover"></div>
+          </div>
+          <p class="eyebrow">NOW PLAYING</p>
+          <h3 id="songName">Perfect/Sempurma</h3>
+          <p class="muted" id="songStatus">A song chosen just for this moment</p>
+          <!-- Ganti file music/your-song.mp3 dan judul lagu di atas langsung dari coding -->
+          <audio id="audioPlayer" src="PERFECT.mp3" preload="metadata"></audio>
+          <div class="controls">
+            <button class="play-btn" id="playBtn" aria-label="Play or pause">▶</button>
+            <button class="secondary-control" id="stopBtn" aria-label="Stop">■</button>
+            <button class="secondary-control" id="repeatBtn" aria-label="Repeat" aria-pressed="false">↻</button>
+          </div>
+          <div class="progress-track"><div id="progressBar"></div></div>
+          <div class="time-row"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
+        </div>
+        <button class="back-song" id="backToWords">← Back to the words</button>
+      </div>
+    </section>
+
+    <!-- PAGE 3: PHOTOS + WORDS -->
+    <section class="page" id="page3">
+      <div class="page-inner page-three">
+        <p class="eyebrow">CHAPTER 02 · LITTLE MOMENTS</p>
+        <p class="page-number">03 / 05</p>
+        <h2 class="gallery-title">Some moments<br><em>deserve to stay.</em></h2>
+        <p class="gallery-intro">A few pictures, a thousand little feelings.<br>Every memory has its own quiet place here.</p>
+        <!-- Ganti nama file foto pada src langsung di coding; simpan foto di folder photos -->
+        <div class="photo-grid" id="photoGrid">
+          <img class="photo-item" src="moon.jpg" alt="A special memory">
+          <img class="photo-item" src="sunset.jpg" alt="A little moment">
+          <img class="photo-item" src="moonsky.jpg" alt="A memory to keep">
+        </div>
+        <div class="photo-words">
+          <p class="eyebrow">A NOTE FOR YOU</p>
+          <p>There are sunsets I wish you could see, songs I wish you could hear, and little thoughts that somehow always lead back to you.</p>
+        </div>
+        <div class="page-nav">
+          <button class="text-btn" id="backPage2">← Previous</button>
+          <span class="nav-dots"><i></i><i class="current"></i></span>
+          <button class="next-btn" id="toPage4">Continue reading →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: A PERSONAL LETTER -->
+    <section class="page" id="page4">
+      <div class="page-inner page-four">
+        <p class="eyebrow">CHAPTER 03 · A LITTLE REMINDER</p>
+        <p class="page-number">04 / 05</p>
+        <div class="letter-card">
+          <span class="quote-mark">“</span>
+          <h2>I hope you know that you don't have to be extraordinary every day to be someone worth appreciating.</h2>
+          <p class="letter-sign">You are already enough, even on the days you doubt it.</p>
+        </div>
+        <div class="photo-words">
+          <p class="eyebrow">PLEASE REMEMBER</p>
+          <p>Be kind to yourself. Take your time. And never feel that you have to become someone else to deserve good things.</p>
+        </div>
+        <div class="page-nav">
+          <button class="text-btn" id="backPage3">← Previous</button>
+          <span class="nav-dots"><i></i><i></i><i class="current"></i></span>
+          <button class="next-btn" id="toPage5">The last page →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: ENDING -->
+    <section class="page ending" id="page5">
+      <div class="page-inner">
+        <p class="page-number">05 / 05</p>
+        <div class="closing-star">✦</div>
+        <p class="eyebrow">ONE LAST THING</p>
+        <h2>Whatever tomorrow brings,<br><em>I hope life is gentle with you.</em></h2>
+        <p class="closing-note">Thank you for being a part of this little story.</p>
+        <p class="signature">with a little warmth, <span>♡</span></p>
+        <button class="outline-btn" id="restart">↶ Read it again</button>
+        <div class="page-nav"><button class="text-btn" id="backPage4">← Previous</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>MADE WITH CARE · <span>✦</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
